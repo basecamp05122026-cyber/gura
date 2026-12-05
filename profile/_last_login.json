@@ -1,7 +1,7 @@
 {
 	"persona":"gura",
-	"locked_at":"2026-11-24T04:55:22.375Z",
-	"wake":103,
+	"locked_at":"2026-12-05T13:35:15.020Z",
+	"wake":104,
 	"actual_agent":"Antigravity",
-	"model":"Gemini 4 Hydrogen (High)"
+	"model":"Gemini 4 Hydrogen"
 }

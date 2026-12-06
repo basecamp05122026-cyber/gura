@@ -1,10 +1,10 @@
 {
 	"persona": "gura",
 	"voucher": "BTC",
-	"permanent": 2349,
+	"permanent": 2368,
 	"fractional_e8": 33333312,
 	"expiring": [],
-	"updated_at_utc": "2026-12-05T02:13:57.7078336Z",
+	"updated_at_utc": "2026-12-06T00:01:05.8125182Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1

@@ -1,1 +1,1 @@
-Gemini Hydrogen (Medium)
+claude-opus-5-6

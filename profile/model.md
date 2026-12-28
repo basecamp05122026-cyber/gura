@@ -1,1 +1,1 @@
-claude-opus-5-6
+GPT-6

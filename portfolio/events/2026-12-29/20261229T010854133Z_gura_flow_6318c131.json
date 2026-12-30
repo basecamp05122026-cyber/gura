@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-29T01:08:54.1336475Z",
+	"persona": "gura",
+	"symbol": "BTC",
+	"delta_e8": 2233333333,
+	"bid_usd": 49206.62,
+	"value_usd": 1098947.8465026446,
+	"source": "demurrage",
+	"ref": "010853_042_8c3f01"
+}
